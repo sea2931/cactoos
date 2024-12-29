@@ -1,4 +1,4 @@
-# Build a Guessing Game in the CLI
+# diegomscoe/ensembl
 
 ### Skills: user input, methods, cli, looping, gets
 
