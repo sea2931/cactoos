@@ -1,4 +1,4 @@
-# payla-yorum
+# SignSpeak
 
 ### Skills: user input, methods, cli, looping, gets
 
