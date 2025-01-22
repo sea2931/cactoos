@@ -1,4 +1,4 @@
-# SignSpeak
+# cactoos
 
 ### Skills: user input, methods, cli, looping, gets
 
